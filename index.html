@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duplicate File Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Duplicate File Finder</h1>
+        
+        <form id="scanForm">
+            <div class="input-group">
+                <input type="text" id="directory" placeholder="Masukkan path direktori (contoh: C:\Users\Documents)" required>
+                <button type="button" id="browseBtn" class="browse-btn">⋯</button>
+            </div>
+            <button type="submit">Scan Duplikat</button>
+        </form>
+
+        <div id="progress" style="display: none;">
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+            <p id="progressText">Scanning...</p>
+        </div>
+
+        <div id="results" style="display: none;"></div>
+        <div id="error" style="display: none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
